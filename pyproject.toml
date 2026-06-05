@@ -1,0 +1,14 @@
+[project]
+name = "airplay-cli"
+version = "0.1.0"
+description = "Local helper around pyatv, ffprobe, and ffmpeg for AirPlay streaming to Apple TV"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp==3.13.5",
+    "certifi==2026.5.20",
+    "pyatv @ git+https://github.com/postlund/pyatv.git@8848ad3fd9ae46b8eb733bfc667b536a28f04c5a",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.pyatv.conf
+
+# Media files and generated caches
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.avi
+*.airplay/
+*.srt
+*.vtt
